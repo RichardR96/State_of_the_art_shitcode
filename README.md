@@ -452,6 +452,13 @@ And keep it that way for the time being.
 
 Don't delete the code your app doesn't use. At most, comment it out.
 
+<a id="p21"></a>
+### 💩 21. Name your files final_v2_REAL_final.js
+
+Version control is for cowards. Keep every iteration in the same folder.
+
+_Good 👍🏻_
+
 ---
 
 ## Contributing
