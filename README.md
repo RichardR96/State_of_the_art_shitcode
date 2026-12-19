@@ -1,4 +1,4 @@
-# 💩 State of the Art Shitcode
+# 💩 State of the Art Shitcode.
 
 [![State-of-the-art Shitcode](https://img.shields.io/static/v1?label=State-of-the-art&message=Shitcode&color=7B5804)](https://github.com/drylikov/State_of_the_art_shitcode)
 
