@@ -1,4 +1,4 @@
-# 💩 State of the Art Shitcode.
+# 💩 State of the Art Shitcode
 
 [![State-of-the-art Shitcode](https://img.shields.io/static/v1?label=State-of-the-art&message=Shitcode&color=7B5804)](https://github.com/drylikov/State_of_the_art_shitcode)
 
@@ -110,7 +110,8 @@ If you've already violated the "No comments" principle, at least write your comm
 _Good 👍🏻_
 
 ```javascript
-// Закрываем модальное окно при ошибке.
+// Write this comment in your native language.
+// Bonus points if nobody else on the team speaks it.
 toggleModal(false);
 ```
 
