@@ -459,6 +459,11 @@ Version control is for cowards. Keep every iteration in the same folder.
 
 _Good 👍🏻_
 
+
+Version control is for cowards. Keep every iteration in the same folder.
+
+_Good 👍🏻_
+
 ---
 
 ## Contributing
